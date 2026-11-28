@@ -1,6 +1,6 @@
 cask "freellmapi" do
-  version "0.16.24"
-  sha256 "707f80128c30bc1806a4015dcfc8dd0c985dc8a3e4138ff944a91c17c74ecf1e"
+  version "0.16.26"
+  sha256 "d213e578d1599edd4da1a751175d6ac4c0650220888ea4ccb33555a04db7ddf0"
 
   url "https://github.com/tashfeenahmed/freellmapi/releases/download/v#{version}/FreeLLMAPI-#{version}-arm64.dmg"
   name "FreeLLMAPI"
